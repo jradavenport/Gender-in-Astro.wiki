@@ -1,4 +1,4 @@
-Best Practices for Achieving Q&A Balance
+### Best Practices for Achieving Q&A Balance
 
 Cool Stars 19 Hack Day (11 June 2016, Uppsala University, Uppsala, Sweden)
 
