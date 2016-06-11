@@ -5,6 +5,8 @@ Resources:
 - [Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
 - [Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
 -[Ten Simple Rules to Achieve Conference Speaker Gender Balance](http://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1003903.PDF)
+-[Countering gender bias at conferences](http://www.sciencemag.org/careers/2015/07/countering-gender-bias-conferences)
+-[Gender differences in conference presentations: a consequence of self-selection?](https://peerj.com/articles/627.pdf)
 
 Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
 - The provision of childcare at the conference for delegates;
@@ -35,3 +37,9 @@ Ten Simple Rules to Achieve Conference Speaker Gender Balance
 - Report the Data: See how well the conference meets its stated policy goals.
 - Build and Use Databases: Some people find it difficult to come up with names of women speakers compared to men speakers. Make a list of possible names and make it known.
 - Support Women at Meetings: For example have child-care available.
+
+Countering gender bias at conferences
+Results from [Schroeder et al., 2013](http://onlinelibrary.wiley.com/doi/10.1111/jeb.12198/full)
+They point out that a higher proportion of women declined invitations to speak at evolutionary biology conferences compared to men.
+Conveners should find out why speakers decline invitations so that organizers can explore possible alternative arrangements that could help make sure more people are able to attend and present.
+E.g. Weekend meetings can cause problems due to family commitments but also early weekday meetings can interfere with local people and school-runs.
