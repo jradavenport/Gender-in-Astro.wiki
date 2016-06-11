@@ -1,9 +1,9 @@
 Resources:
--[Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
--[The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
--[Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
--[Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
--[Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
+- [Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
+- [The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
+- [Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
+- [Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
+- [Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
 
 Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
 - The provision of childcare at the conference for delegates;
