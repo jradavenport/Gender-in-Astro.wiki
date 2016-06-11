@@ -38,22 +38,22 @@ Biggest responsibility for Q&A balance falls on session chairs.  Best case: Chai
 Goal is balance.  Literature suggests more questions helps.
 
 Most Important Points
---Ask specifically for questions, rather than “questions and comments.”
---Ask for names and affiliations of individuals who ask questions (for recording purposes).
-Wait for several hands to be raised.
---Priority should be given to junior scientists, women and otherwise underrepresented individuals.
+* Ask specifically for questions, rather than “questions and comments.”
+* Ask for names and affiliations of individuals who ask questions (for recording purposes).
+* Wait for several hands to be raised.
+* Priority should be given to junior scientists, women and otherwise underrepresented individuals.
 
 Further Suggestions:
---At the beginning of the session, the chair should specifically encourage junior scientists to ask questions.  Also prepares senior people for snubbing.  Example:
-“There are many junior scientists in this session.  I would like to encourage you to ask questions during the Q&A’s.”
-“Please ask questions, but we are on a schedule, and if you go on I will cut you off.”
---Don’t begin the Q&A session with making a comment of your own. 
---Do not immediately select the first hand to go up.  Wait a few seconds to see if other hands go up, and take note of the balance.
---Once 4 questions have been asked, otherwise reticent questioners may be willing to raise their hands.  Aim for 4-6 questions.
---Be strict with talk time so that the maximum amount of time is available for questions.  One method is to set a clock so that an alarm to goes off when the time is finished, interrupting the speaker.  If a speaker goes over, penalize their Q&A time, not other speakers.
---Cut off questioners whose questions become speeches.  This is challenging, and can involve a power dynamic (chair is junior to the questioner).  How does a junior chair tell a senior person to hurry it up?  Ideas:
-“Perhaps this is better for the coffee break.”
-“Apologies, but for the sake of time can you ask your question?”
+* At the beginning of the session, the chair should specifically encourage junior scientists to ask questions.  Also prepares senior people for snubbing.  Example:
+* “There are many junior scientists in this session.  I would like to encourage you to ask questions during the Q&A’s.”
+* “Please ask questions, but we are on a schedule, and if you go on I will cut you off.”
+* Don’t begin the Q&A session with making a comment of your own. 
+* Do not immediately select the first hand to go up.  Wait a few seconds to see if other hands go up, and take note of the balance.
+* Once 4 questions have been asked, otherwise reticent questioners may be willing to raise their hands.  Aim for 4-6 questions.
+* Be strict with talk time so that the maximum amount of time is available for questions.  One method is to set a clock so that an alarm to goes off when the time is finished, interrupting the speaker.  If a speaker goes over, penalize their Q&A time, not other speakers.
+* Cut off questioners whose questions become speeches.  This is challenging, and can involve a power dynamic (chair is junior to the questioner).  How does a junior chair tell a senior person to hurry it up?  Ideas:
+* “Perhaps this is better for the coffee break.”
+* “Apologies, but for the sake of time can you ask your question?”
 
 
 QUESTION ASKERS
