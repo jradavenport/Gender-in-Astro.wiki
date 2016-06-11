@@ -1,4 +1,4 @@
-*Resources:*
+**Resources:**
 - [Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
 - [The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
 - [Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
@@ -10,7 +10,7 @@
 - [Who Takes the Floor and Why: Gender, Power, and Volubility in Organizations](http://asq.sagepub.com/content/56/4/622.full.pdf)
 - [Percentages of Conference Invited Speakers Who Are Women](http://www.aas.org/cswa/percent.html)
 
-*Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A:*
+**Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A:**
 - The provision of childcare at the conference for delegates;
 - The option to attend the conference remotely (i.e. via streaming) for those who can’t
 attend in person;
