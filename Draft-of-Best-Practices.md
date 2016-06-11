@@ -26,9 +26,9 @@ FOR SPLINTER ORGANIZERS
 
 What guidelines should be put together for splinter organizers? Both on gender balance and on question/answer periods.  Given its affect on Q&A balance, a review of splinter proposals should include session chair balance as a figure of merit when judged by the SOC.  Splinter proposers should be told this in advance.
 
-DESIGNING A BALANCED SESSION
+FOR BOTH SOC AND SPLINTER ORGANIZERS: DESIGNING A BALANCED SESSION
 
-Speaker fractions should be monitored.  Literature indicates the more questions that are asked, the more gender balance is achieved.  At least 5 minutes for questions, even for the shortest talk.
+Speaker fractions should be monitored.  Literature indicates the more questions that are asked, the more gender balance is achieved.  Therefore, organizers should plane for at least 5 minutes for questions, even for the shortest talk.
 
 SESSION CHAIRS
 
