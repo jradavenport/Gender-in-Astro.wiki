@@ -1,10 +1,10 @@
 Links:
 
-[Paper one](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
+[Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
 
-[Two](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
+[Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
 
-[Three](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
+[The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
 
 [Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
 
