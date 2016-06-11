@@ -1,6 +1,7 @@
 ### Best Practices for Achieving Q&A Balance
 
-Cool Stars 19 Hack Day (11 June 2016, Uppsala University, Uppsala, Sweden)
+Cool Stars 19 Hack Day
+11 June 2016, Uppsala University, Uppsala, Sweden
 
 Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (BU), Sarah Schmidt (AIP Potsdam)
 
@@ -12,7 +13,7 @@ In that case, it is important that we balance our Q&A sessions to not simply ref
 
 This document focuses on gender and seniority because they are two of the most observable differences in our community and divide it into multiple large groups - but the ultimate goal is to have a conference + Q&A balance that reflects the underlying community and encourages contributions from marginalized groups. We welcome additional input on this topic. 
 
-FOR CONFERENCE ORGANIZERS
+## FOR CONFERENCE ORGANIZERS
 
 Studies indicate that Q&A balance is related to SOC, speaker, chair and attendee balance (Pritchard et al. 2015, Horner et al 2016).  First step for the conference organizers is to ensure balance when assembling in the SOC. In that case, it is useful to have the demographics of your community - from the CSWA, 25% of AAS members are women, AGU is 25% women, and IAU is 15% women. Note that some subfields have a larger representation of women and an SOC drawn from those communities should have a larger representation of women. 
 
