@@ -39,7 +39,7 @@ Ten Simple Rules to Achieve Conference Speaker Gender Balance
 - Support Women at Meetings: For example have child-care available.
 
 Countering gender bias at conferences
--Results from [Schroeder et al., 2013](http://onlinelibrary.wiley.com/doi/10.1111/jeb.12198/full)
--They point out that a higher proportion of women declined invitations to speak at evolutionary biology conferences compared to men
--Conveners should find out why speakers decline invitations so that organizers can explore possible alternative arrangements that could help make sure more people are able to attend and present.
+- Results from [Schroeder et al., 2013](http://onlinelibrary.wiley.com/doi/10.1111/jeb.12198/full)
+- They point out that a higher proportion of women declined invitations to speak at evolutionary biology conferences compared to men
+- Conveners should find out why speakers decline invitations so that organizers can explore possible alternative arrangements that could help make sure more people are able to attend and present.
 E.g. Weekend meetings can cause problems due to family commitments but also early weekday meetings can interfere with local people and school-runs.
