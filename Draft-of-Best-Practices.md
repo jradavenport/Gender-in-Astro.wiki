@@ -20,7 +20,7 @@ FOR CONFERENCE SOC
 
 Getting guidelines for Speaker Balance, any other thing that can be done ahead of time - especially in scheduling times for speakers (minimum time for questions ~5 minutes) and speaker balance. The follow link contains "Ten Simple Rules to Achieve Conference Speaker Gender Balance":  http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238945/ 
 
-Pritchard et al. (2015) recommends addressing equity directly in a plenary talk during the conference.  We suggest having this early in a conference, perhaps even in the conference opening, so that more people are exposed.  
+Pritchard et al. (2015) recommends addressing equity directly in a plenary talk during the conference.  We suggest having this early in a conference, perhaps even in the conference opening, so that more people are exposed to the talk.  
 
 FOR SPLINTER ORGANIZERS
 
