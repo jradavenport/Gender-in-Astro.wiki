@@ -1,14 +1,12 @@
 Links:
 
-<http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091>[What]
+[Paper one](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
 
-<http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P>
+[Two](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
 
-<http://adsabs.harvard.edu/abs/2016arXiv160501498H>
+[Three](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
 
-
-sjschmidt [10:47 AM]  
-http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html
+[Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
 
 
 Here we shall put some links to papers!
