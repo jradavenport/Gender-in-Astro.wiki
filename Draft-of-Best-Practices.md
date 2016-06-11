@@ -52,12 +52,13 @@ Further Suggestions:
 * Once 4 questions have been asked, otherwise reticent questioners may be willing to raise their hands.  Aim for 4-6 questions.
 * Be strict with talk time so that the maximum amount of time is available for questions.  One method is to set a clock so that an alarm to goes off when the time is finished, interrupting the speaker.  If a speaker goes over, penalize their Q&A time, not other speakers.
 * Cut off questioners whose questions become speeches.  This is challenging, and can involve a power dynamic (chair is junior to the questioner).  How does a junior chair tell a senior person to hurry it up?  Ideas:
-* “Perhaps this is better for the coffee break.”
-* “Apologies, but for the sake of time can you ask your question?”
+* * “Perhaps this is better for the coffee break.”
+* * “Apologies, but for the sake of time can you ask your question?”
 
 
 QUESTION ASKERS
---The best questions - whether you agree with the speaker or not - are both civil and concise. More specifically: 
+
+The best questions - whether you agree with the speaker or not - are both civil and concise. More specifically: 
 Please limit yourself to questions that could be generally useful to the community.  State this explicitly before Q&A.
 
 If you disagree: “Register your dissent and the reasoning behind it without taking up too much time (or unleashing strong emotions). If your point is widely shared in the room, you won’t need to labour it; if it is not, a lengthy intervention will not win you many converts. You can always discuss your issues after the session.[1]”
