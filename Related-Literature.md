@@ -1,28 +1,22 @@
 Resources:
-[Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
-[Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
-[The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
-[Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
-[Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
+-[Report from the 2014 UK National Meeting](http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P)
+-[The Gender Balance of the Australian Space Research Community](http://adsabs.harvard.edu/abs/2016arXiv160501498H)
+-[Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
+-[Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
+-[Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
 
 Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
 - The provision of childcare at the conference for delegates;
 - The option to attend the conference remotely (i.e. via streaming) for those who can’t
 attend in person;
-- The organisation of networking sessions during the daytime, for those who can’t
-attend evening events;
-- Aiming to increase the fraction of female plenary speakers above parity with the
-current demographic distribution of attendees;
+- The organisation of networking sessions during the daytime, for those who can’t attend evening events;
+- Aiming to increase the fraction of female plenary speakers above parity with the current demographic distribution of attendees;
 - Inviting a plenary speaker to talk on the topic of equity in space science;
-- Increasing the visibility of female space scientists online by creating Wikipedia and
-Scimex profiles2
-- Creating a repository of information on women working in space science (such as
-pictures, CVs and biographies), to provide a teaching resource.
-Literature on Gender Q&A:
-
+- Increasing the visibility of female space scientists online by creating Wikipedia and Scimex profiles2
+- Creating a repository of information on women working in space science (such as pictures, CVs and biographies), to provide a teaching resource.
 
 Suggestions from Masters et al. (2015):
--More women as chairs (marginal effect in UK, but significant in US)
+- More women as chairs (marginal effect in UK, but significant in US)
 - Favouring women to ask the first question may also have a simple positive impact. 
 - Providing session Chairs with strategies to maintain discussion and encourage longer Q&A sessions may have a positive impact on the participation of female astronomers in asking questions.
 - In classroom interactions positive effects on gender equal participation have been shown when teachers wait longer to get answers, and don’t immediately go to the first person who raises their hands (Murphy and Whitelegg, 2006).
