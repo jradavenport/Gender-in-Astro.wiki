@@ -45,3 +45,15 @@ Countering gender bias at conferences
 - They point out that a higher proportion of women declined invitations to speak at evolutionary biology conferences compared to men
 - Conveners should find out why speakers decline invitations so that organizers can explore possible alternative arrangements that could help make sure more people are able to attend and present.
 E.g. Weekend meetings can cause problems due to family commitments but also early weekday meetings can interfere with local people and school-runs.
+
+Gender differences in conference presentations: a consequence of self-selection?
+- Compared gender differences in exposure and visibility at an evolutionary biology conference (both at student and post-PHD level)
+- 1:1 ratio of men to women
+- Considering talks, women spoke for 17% less time than men.
+- Women were more likely than men to prefer a short talk, regardless of academic level.
+
+They suggest:
+- Greater effort should be made to educate both supervisors and students about innate gender differences in behaviour
+- The language used by conference organisers when inviting submission of abstracts should be reviewed as it may discourage women from submitting abstracts for particular presentation types (Born & Taris, 2010).
+- All abstracts (for all conferences) should, at the very least, be scored blind with respect to gender, as is the case for an increasing number of journals.
+- Organisers could provide links to manuscripts and documents that highlight potential gender differences and their implications.
