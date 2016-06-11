@@ -8,6 +8,7 @@ Resources:
 - [Countering gender bias at conferences](http://www.sciencemag.org/careers/2015/07/countering-gender-bias-conferences)
 - [Gender differences in conference presentations: a consequence of self-selection?](https://peerj.com/articles/627.pdf)
 - [Who Takes the Floor and Why: Gender, Power, and Volubility in Organizations](http://asq.sagepub.com/content/56/4/622.full.pdf)
+- [Percentages of Conference Invited Speakers Who Are Women](http://www.aas.org/cswa/percent.html)
 
 Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
 - The provision of childcare at the conference for delegates;
