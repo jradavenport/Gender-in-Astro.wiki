@@ -1,6 +1,7 @@
 ### Best Practices for Achieving Q&A Balance
 
 Cool Stars 19 Hack Day
+
 11 June 2016, Uppsala University, Uppsala, Sweden
 
 Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (BU), Sarah Schmidt (AIP Potsdam)
