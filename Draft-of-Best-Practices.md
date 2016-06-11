@@ -1,0 +1,1 @@
+Aimed at conference Scientific Organizing Committee (SOC) and session chairs, we are compiling a list of recommended best practices for facilitating questions from people of all genders and levels of seniority.
