@@ -4,6 +4,7 @@ Resources:
 - [Astro-ph white paper from Jim et. al on AAS 223 results](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091)
 - [Jim's blog post on initial results](http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html)
 - [Guardian Article guide on asking good questions](http://www.theguardian.com/higher-education-network/2015/nov/11/dont-be-a-conference-troll-a-guide-to-asking-good-questions?CMP=share_btn_tw)
+-[Ten Simple Rules to Achieve Conference Speaker Gender Balance](http://journals.plos.org/ploscompbiol/article/asset?id=10.1371%2Fjournal.pcbi.1003903.PDF)
 
 Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
 - The provision of childcare at the conference for delegates;
@@ -25,3 +26,12 @@ Suggestions from Masters et al. (2015):
 – Question askers should be asked to identify themselves by name.
 – If possible, Q&A sessions should not be cut short before at least 4 questions have been asked (if they need to be ended early). To enable this session organisers should schedule enough time for questions and speakers should not
 be allowed to run over time.
+
+Ten Simple Rules to Achieve Conference Speaker Gender Balance
+- Collect the data: Record the number and gender of people attending
+- Develop a Speaker policy: Have a policy that states what the committee wants to achieve for its members and audience when putting together the speaker program. E.g. Having a gender balance, Scientific diversity, level of seniority. In other words have goals in this policy.
+- Make the Policy available: Make it visible. Put it online for everyone to see.
+- Establish a Balanced and Informed Program Committee: Need to have a diverse programme committee to have a diverse speaker list.
+- Report the Data: See how well the conference meets its stated policy goals.
+- Build and Use Databases: Some people find it difficult to come up with names of women speakers compared to men speakers. Make a list of possible names and make it known.
+- Support Women at Meetings: For example have child-care available.
