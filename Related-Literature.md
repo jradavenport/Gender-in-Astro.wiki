@@ -10,7 +10,7 @@ Resources:
 - [Who Takes the Floor and Why: Gender, Power, and Volubility in Organizations](http://asq.sagepub.com/content/56/4/622.full.pdf)
 - [Percentages of Conference Invited Speakers Who Are Women](http://www.aas.org/cswa/percent.html)
 
-Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: 
+**Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A: **
 - The provision of childcare at the conference for delegates;
 - The option to attend the conference remotely (i.e. via streaming) for those who can’t
 attend in person;
@@ -20,7 +20,7 @@ attend in person;
 - Increasing the visibility of female space scientists online by creating Wikipedia and Scimex profiles2
 - Creating a repository of information on women working in space science (such as pictures, CVs and biographies), to provide a teaching resource.
 
-Suggestions from Masters et al. (2015):
+**Suggestions from Masters et al. (2015):**
 - More women as chairs (marginal effect in UK, but significant in US)
 - Favouring women to ask the first question may also have a simple positive impact. 
 - Providing session Chairs with strategies to maintain discussion and encourage longer Q&A sessions may have a positive impact on the participation of female astronomers in asking questions.
@@ -31,7 +31,7 @@ Suggestions from Masters et al. (2015):
 – If possible, Q&A sessions should not be cut short before at least 4 questions have been asked (if they need to be ended early). To enable this session organisers should schedule enough time for questions and speakers should not
 be allowed to run over time.
 
-Ten Simple Rules to Achieve Conference Speaker Gender Balance
+**Ten Simple Rules to Achieve Conference Speaker Gender Balance**
 - Collect the data: Record the number and gender of people attending
 - Develop a Speaker policy: Have a policy that states what the committee wants to achieve for its members and audience when putting together the speaker program. E.g. Having a gender balance, Scientific diversity, level of seniority. In other words have goals in this policy.
 - Make the Policy available: Make it visible. Put it online for everyone to see.
@@ -40,13 +40,13 @@ Ten Simple Rules to Achieve Conference Speaker Gender Balance
 - Build and Use Databases: Some people find it difficult to come up with names of women speakers compared to men speakers. Make a list of possible names and make it known.
 - Support Women at Meetings: For example have child-care available.
 
-Countering gender bias at conferences
+**Countering gender bias at conferences**
 - Results from [Schroeder et al., 2013](http://onlinelibrary.wiley.com/doi/10.1111/jeb.12198/full)
 - They point out that a higher proportion of women declined invitations to speak at evolutionary biology conferences compared to men
 - Conveners should find out why speakers decline invitations so that organizers can explore possible alternative arrangements that could help make sure more people are able to attend and present.
 E.g. Weekend meetings can cause problems due to family commitments but also early weekday meetings can interfere with local people and school-runs.
 
-Gender differences in conference presentations: a consequence of self-selection?
+**Gender differences in conference presentations: a consequence of self-selection?**
 - Compared gender differences in exposure and visibility at an evolutionary biology conference (both at student and post-PHD level)
 - 1:1 ratio of men to women
 - Considering talks, women spoke for 17% less time than men.
