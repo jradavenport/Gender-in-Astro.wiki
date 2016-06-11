@@ -53,7 +53,7 @@ Further Suggestions:
 * Be strict with talk time so that the maximum amount of time is available for questions.  One method is to set a clock so that an alarm to goes off when the time is finished, interrupting the speaker.  If a speaker goes over, penalize their Q&A time, not other speakers.
 * Cut off questioners whose questions become speeches.  This is challenging, and can involve a power dynamic (chair is junior to the questioner).  How does a junior chair tell a senior person to hurry it up?  Ideas:
 * “Perhaps this is better for the coffee break.”
-* * “Apologies, but for the sake of time can you ask your question?”
+* “Apologies, but for the sake of time can you ask your question?”
 
 
 QUESTION ASKERS
