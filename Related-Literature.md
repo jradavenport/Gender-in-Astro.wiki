@@ -1,5 +1,16 @@
 Links:
 
+<http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1403.3091>[What]
+
+<http://adsabs.harvard.edu/abs/2014A%26G....55f.6.8P>
+
+<http://adsabs.harvard.edu/abs/2016arXiv160501498H>
+
+
+sjschmidt [10:47 AM]  
+http://www.ifweassume.com/2014/03/report-gender-in-aas-talks.html
+
+
 Here we shall put some links to papers!
 
 incl. the astro papers published so far
@@ -18,6 +29,7 @@ current demographic distribution of attendees;
 Scimex profiles2
 - Creating a repository of information on women working in space science (such as
 pictures, CVs and biographies), to provide a teaching resource.
+Literature on Gender Q&A:
 
 
 Suggestions from Masters et al. (2015):
