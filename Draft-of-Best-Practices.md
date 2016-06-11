@@ -7,6 +7,7 @@ Cool Stars 19 Hack Day
 Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (BU), Sarah Schmidt (AIP Potsdam)
 
 THOUGHTS ON THE GOALS OF Q&A
+
 Unlike a private interaction during a coffee break, the Q&A interaction is public, so there is the opportunity for everyone in the audience to learn from a question.  There is also the opportunity for discussion, wherein another questioner comments on an exchange between a previous questioner and the speaker.  Ultimately the goal is for everyone to learn something from the Q&A interaction, not just the speaker and the questioner.
 
 In that case, it is important that we balance our Q&A sessions to not simply reflect the ideas and opinions for the most senior people, but to actively engage a broad range of individuals and ideas in our community. 
@@ -14,20 +15,25 @@ In that case, it is important that we balance our Q&A sessions to not simply ref
 This document focuses on gender and seniority because they are two of the most observable differences in our community and divide it into multiple large groups - but the ultimate goal is to have a conference + Q&A balance that reflects the underlying community and encourages contributions from marginalized groups. We welcome additional input on this topic. 
 
 FOR CONFERENCE ORGANIZERS
+
 Studies indicate that Q&A balance is related to SOC, speaker, chair and attendee balance (Pritchard et al. 2015, Horner et al 2016).  First step for the conference organizers is to ensure balance when assembling in the SOC. In that case, it is useful to have the demographics of your community - from the CSWA, 25% of AAS members are women, AGU is 25% women, and IAU is 15% women. Note that some subfields have a larger representation of women and an SOC drawn from those communities should have a larger representation of women. 
 
 FOR CONFERENCE SOC
+
 Getting guidelines for Speaker Balance, any other thing that can be done ahead of time - especially in scheduling times for speakers (minimum time for questions ~5 minutes) and speaker balance. The follow link contains "Ten Simple Rules to Achieve Conference Speaker Gender Balance":  http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238945/ 
 
 Pritchard et al. (2015) recommends addressing equity directly in a plenary talk during the conference.  We suggest having this early in a conference, perhaps even in the conference opening, so that more people are exposed.  
 
 FOR SPLINTER ORGANIZERS
+
 What guidelines should be put together for splinter organizers? Both on gender balance and on question/answer periods.  Given its affect on Q&A balance, a review of splinter proposals should include session chair balance as a figure of merit when judged by the SOC.  Splinter proposers should be told this in advance.
 
 DESIGNING A BALANCED SESSION
+
 Speaker fractions should be monitored.  Literature indicates the more questions that are asked, the more gender balance is achieved.  At least 5 minutes for questions, even for the shortest talk.
 
 SESSION CHAIRS
+
 Biggest responsibility for Q&A balance falls on session chairs.  Best case: Chairs receive in-person training before a conference.  Otherwise a list of guidelines.  Here are suggestions collated from references.
 
 Goal is balance.  Literature suggests more questions helps.
