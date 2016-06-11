@@ -4,7 +4,7 @@ Cool Stars 19 Hack Day
 
 11 June 2016, Uppsala University, Uppsala, Sweden
 
-Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (BU), Sarah Schmidt (AIP Potsdam)
+Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (Boston University), Sarah Schmidt (AIP Potsdam)
 
 Aimed at conference Scientific Organizing Committee (SOC) and session chairs, we are compiling a list of recommended best practices for facilitating questions from people of all genders and levels of seniority.
 
