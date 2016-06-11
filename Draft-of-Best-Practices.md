@@ -1,12 +1,10 @@
-Aimed at conference Scientific Organizing Committee (SOC) and session chairs, we are compiling a list of recommended best practices for facilitating questions from people of all genders and levels of seniority.
-
 Best Practices for Achieving Q&A Balance
 
 Cool Stars 19 Hack Day
 
 Authors, in alphabetical order: Rachel Booth (Queens University Belfast), Phil Muirhead (BU), Sarah Schmidt (AIP Potsdam)
 
-THOUGHTS ON THE GOALS OF Q&A
+Aimed at conference Scientific Organizing Committee (SOC) and session chairs, we are compiling a list of recommended best practices for facilitating questions from people of all genders and levels of seniority.
 
 Unlike a private interaction during a coffee break, the Q&A interaction is public, so there is the opportunity for everyone in the audience to learn from a question.  There is also the opportunity for discussion, wherein another questioner comments on an exchange between a previous questioner and the speaker.  Ultimately the goal is for everyone to learn something from the Q&A interaction, not just the speaker and the questioner.
 
