@@ -9,6 +9,7 @@
 - [Gender differences in conference presentations: a consequence of self-selection?](https://peerj.com/articles/627.pdf)
 - [Who Takes the Floor and Why: Gender, Power, and Volubility in Organizations](http://asq.sagepub.com/content/56/4/622.full.pdf)
 - [Percentages of Conference Invited Speakers Who Are Women](http://www.aas.org/cswa/percent.html)
+- [Google Speadsheet containing EVEN MORE (from SJS)](https://docs.google.com/spreadsheets/d/1CzmDnzsg0pNo4YxV1tsHxSWg_bDc5UwGtrmA5p-i1tc/edit?usp=sharing)
 
 **Suggestions from Horner et al. (2016) based on 2015 Australian Space Research Community.  Related to gender participation more than Q&A:**
 - The provision of childcare at the conference for delegates;
