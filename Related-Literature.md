@@ -21,7 +21,7 @@ attend in person;
 - Increasing the visibility of female space scientists online by creating Wikipedia and Scimex profiles2
 - Creating a repository of information on women working in space science (such as pictures, CVs and biographies), to provide a teaching resource.
 
-**Suggestions from Masters et al. (2015):**
+**Suggestions from Pritchard et al. (2014):**
 - More women as chairs (marginal effect in UK, but significant in US)
 - Favouring women to ask the first question may also have a simple positive impact. 
 - Providing session Chairs with strategies to maintain discussion and encourage longer Q&A sessions may have a positive impact on the participation of female astronomers in asking questions.
