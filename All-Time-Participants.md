@@ -6,6 +6,7 @@ Many have graciously contributed their efforts to this project over several year
 - Alex Hagen
 - Katja Poppenhaeger
 - Laura L. Watkins
+- Rachel Booth
 
 names to be sorted:
 
